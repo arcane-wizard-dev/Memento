@@ -12,6 +12,15 @@ MEM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: View and copy the last 250 debug messages from the addon settings, even after a reload or logout",
+			"Fixed: Death screenshots are limited to one every 10 seconds to prevent duplicates",
+			"Requires Arcane Wizard: Library revision 9 or later"
+		}
+	},
+	{
+		version = "v2.53-alpha.1",
+		date = "2026-11-25",
+		entries = {
 			"Changed: HDR is restored one second after the last screenshot [forever]"
 		}
 	},
@@ -77,15 +86,6 @@ MEM.CHANGELOG = {
 		date = "2026-11-08",
 		entries = {
 			"Fixed: Renown events for invalid factions could trigger screenshots"
-		}
-	},
-	{
-		version = "v2.45",
-		date = "2026-11-06",
-		entries = {
-			"Changed: The Basic debug level now shows important messages, while Advanced also includes technical details",
-			"Updated: deDE, enUS, ruRU localizations",
-			"Removed obsolete code for better maintainability"
 		}
 	}
 	-- END GENERATED CHANGELOG
