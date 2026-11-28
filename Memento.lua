@@ -21,6 +21,7 @@ local ZoneSettingKeys = MEM.ZONE_SETTING_BY_TYPE
 local isInitialized = false
 local minutesPassed = 0
 local sessionStartTime = 0
+local lastDeathScreenshotRequest = nil
 
 --------------
 --- Frames ---
@@ -594,7 +595,12 @@ end
 function MementoFrame:PLAYER_DEAD(_)
 	Utils:PrintDebugAdvanced("Event 'PLAYER_DEAD' fired. No payload.")
 
-	if MEM.Settings.event["death-active"] then
+	local now = GetTime()
+	if not MEM.Settings.event["death-active"] then
+		Utils:PrintDebugAdvanced("Death screenshots are disabled. No screenshot requested.")
+	elseif lastDeathScreenshotRequest and now - lastDeathScreenshotRequest < MEM.DEATH_SCREENSHOT_COOLDOWN then
+		Utils:PrintDebugAdvanced("Death screenshot cooldown is active. No screenshot requested.")
+	else
 		local inInstance = IsInInstance()
 		Utils:PrintDebugAdvanced("IsInInstance() returned: inInstance=%s", inInstance)
 
@@ -604,12 +610,11 @@ function MementoFrame:PLAYER_DEAD(_)
 			or (inInstance and instanceMode == 1)
 			or (not inInstance and instanceMode == 2)
 		then
+			lastDeathScreenshotRequest = now
 			ScheduleScreenshot("DeathEventHandler", MEM.Settings.event["death-delay"] + MEM.CAPTURE_DELAY_OFFSET)
 		else
 			Utils:PrintDebugAdvanced("Player died in the wrong area. No screenshot requested.")
 		end
-	else
-		Utils:PrintDebugAdvanced("Death screenshots are disabled. No screenshot requested.")
 	end
 
 	Utils:PrintDebugAdvanced("Event 'PLAYER_DEAD' completed.")
