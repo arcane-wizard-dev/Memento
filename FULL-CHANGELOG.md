@@ -1,3 +1,8 @@
+**v2.53 (2026-11-28)**
+- Added: View and copy the last 250 debug messages from the addon settings, even after a reload or logout
+- Fixed: Death screenshots are limited to one every 10 seconds to prevent duplicates
+- Requires Arcane Wizard: Library revision 9 or later
+
 **v2.53-alpha.1 (2026-11-25)**
 - Changed: HDR is restored one second after the last screenshot [forever]
 
