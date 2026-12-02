@@ -1,3 +1,7 @@
+**v2.54 (2026-12-02)**
+- Changed: The addon no longer loads in Talebound
+- Removed: TOC version for patch 12.1.5 [retail]
+
 **v2.53 (2026-11-28)**
 - Added: View and copy the last 250 debug messages from the addon settings, even after a reload or logout
 - Fixed: Death screenshots are limited to one every 10 seconds to prevent duplicates
