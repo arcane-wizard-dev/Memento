@@ -12,6 +12,14 @@ MEM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Changed: The addon no longer loads in Talebound",
+			"Removed: TOC version for patch 12.1.5 [retail]"
+		}
+	},
+	{
+		version = "v2.53",
+		date = "2026-11-28",
+		entries = {
 			"Added: View and copy the last 250 debug messages from the addon settings, even after a reload or logout",
 			"Fixed: Death screenshots are limited to one every 10 seconds to prevent duplicates",
 			"Requires Arcane Wizard: Library revision 9 or later"
@@ -79,13 +87,6 @@ MEM.CHANGELOG = {
 			"Fixed: The PvP victory filter now checks the player's match team [forever] [retail]",
 			"Minor code adjustments",
 			"Removed obsolete code for better maintainability"
-		}
-	},
-	{
-		version = "v2.46",
-		date = "2026-11-08",
-		entries = {
-			"Fixed: Renown events for invalid factions could trigger screenshots"
 		}
 	}
 	-- END GENERATED CHANGELOG
