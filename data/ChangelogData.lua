@@ -12,6 +12,13 @@ MEM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Changed: Chat commands now ignore capitalization"
+		}
+	},
+	{
+		version = "v2.54",
+		date = "2026-12-02",
+		entries = {
 			"Changed: The addon no longer loads in Talebound",
 			"Removed: TOC version for patch 12.1.5 [retail]"
 		}
@@ -76,17 +83,6 @@ MEM.CHANGELOG = {
 			"Changed: Reworked the options menu to prevent errors in Blizzard's settings and added a button to restore default values",
 			"Removed: Addon options from Blizzard's settings search",
 			"Requires Arcane Wizard: Library revision 5 or later"
-		}
-	},
-	{
-		version = "v2.47",
-		date = "2026-11-08",
-		entries = {
-			"Added: Chat notifications for manual screenshots",
-			"Added: Options to hide the screenshot button's border and background and lock its position",
-			"Fixed: The PvP victory filter now checks the player's match team [forever] [retail]",
-			"Minor code adjustments",
-			"Removed obsolete code for better maintainability"
 		}
 	}
 	-- END GENERATED CHANGELOG
