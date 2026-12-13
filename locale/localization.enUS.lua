@@ -26,6 +26,8 @@ L["help.faq.new-area.question"] = "When does an area count as new?"
 L["help.faq.new-area.answer"] = "Memento tracks visits separately for each character. When \"New Area\" is enabled and the area type is selected, the first visit triggers a screenshot request. Different floors and difficulties of the same instance count as one area."
 L["help.faq.screenshot-folder.question"] = "Where are screenshots saved?"
 L["help.faq.screenshot-folder.answer"] = "WoW saves captures in the Screenshots folder for the version being played. For Retail, the path is World of Warcraft/_retail_/Screenshots."
+L["help.faq.first-victory.question"] = "Why is there no screenshot after defeating a boss again?"
+L["help.faq.first-victory.answer"] = "With \"First Victory Only per Difficulty\" enabled, Memento takes a screenshot the first time each character defeats a dungeon or raid boss on each difficulty."
 
 -- Options
 

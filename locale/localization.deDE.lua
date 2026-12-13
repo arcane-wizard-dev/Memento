@@ -18,6 +18,8 @@ L["help.faq.new-area.question"] = "Wann zählt ein Gebiet als neu?"
 L["help.faq.new-area.answer"] = "Memento merkt sich besuchte Gebiete für jeden Charakter einzeln. Ist „Neues Gebiet“ aktiv und die passende Gebietsart ausgewählt, fordert Memento beim ersten Besuch einen Screenshot an. Weitere Etagen und Schwierigkeitsgrade derselben Instanz zählen als dasselbe Gebiet."
 L["help.faq.screenshot-folder.question"] = "Wo werden die Screenshots gespeichert?"
 L["help.faq.screenshot-folder.answer"] = "WoW speichert die Aufnahmen im Ordner „Screenshots“ der jeweiligen Spielversion. Bei Retail liegt er im Installationsordner unter World of Warcraft/_retail_/Screenshots."
+L["help.faq.first-victory.question"] = "Warum wird bei einem bereits besiegten Boss kein Screenshot erstellt?"
+L["help.faq.first-victory.answer"] = "Ist „Nur beim ersten Sieg pro Schwierigkeitsgrad“ aktiviert, zählt für jeden Charakter nur der erste Sieg über einen Instanzboss auf dem jeweiligen Schwierigkeitsgrad. Bei weiteren Siegen bleibt der Screenshot aus."
 
 -- Options
 

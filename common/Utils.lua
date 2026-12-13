@@ -118,9 +118,15 @@ end
 
 function Utils.OpenHelp()
 	AWL.Frames:OpenSlashHelp(addonName, {SLASH_Memento1, SLASH_Memento2}, nil, {
-		{question = L["help.faq.screenshot-folder.question"], answer = L["help.faq.screenshot-folder.answer"]},
-		{question = L["help.faq.interface.question"], answer = L["help.faq.interface.answer"]},
-		{question = L["help.faq.new-area.question"], answer = L["help.faq.new-area.answer"]}
+		{id = "MEM-001", question = L["help.faq.screenshot-folder.question"], answer = L["help.faq.screenshot-folder.answer"]},
+		{id = "MEM-002", question = L["help.faq.interface.question"], answer = L["help.faq.interface.answer"]},
+		{id = "MEM-003", question = L["help.faq.new-area.question"], answer = L["help.faq.new-area.answer"]},
+		{
+			id = "MEM-004",
+			question = L["help.faq.first-victory.question"],
+			answer = L["help.faq.first-victory.answer"],
+			available = AWL.GAME_TYPE_RETAIL or AWL.GAME_TYPE_FOREVER
+		}
 	})
 end
 
