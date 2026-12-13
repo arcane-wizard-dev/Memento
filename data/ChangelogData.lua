@@ -12,6 +12,14 @@ MEM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: More questions and answers in the in-game help window",
+			"Updated: deDE, enUS, ruRU localizations"
+		}
+	},
+	{
+		version = "v2.55",
+		date = "2026-12-07",
+		entries = {
 			"Changed: Chat commands now ignore capitalization"
 		}
 	},
@@ -74,15 +82,6 @@ MEM.CHANGELOG = {
 		date = "2026-11-14",
 		entries = {
 			"Minor code adjustments"
-		}
-	},
-	{
-		version = "v2.48",
-		date = "2026-11-10",
-		entries = {
-			"Changed: Reworked the options menu to prevent errors in Blizzard's settings and added a button to restore default values",
-			"Removed: Addon options from Blizzard's settings search",
-			"Requires Arcane Wizard: Library revision 5 or later"
 		}
 	}
 	-- END GENERATED CHANGELOG
