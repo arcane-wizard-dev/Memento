@@ -1,3 +1,6 @@
+**v2.57 (2026-12-17)**
+- Added: TOC version for patch 12.2.0 [retail]
+
 **v2.56 (2026-12-13)**
 - Added: More questions and answers in the in-game help window
 - Updated: deDE, enUS, ruRU localizations
