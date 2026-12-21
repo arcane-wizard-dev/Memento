@@ -12,6 +12,13 @@ MEM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: TOC version for patch 12.2.0 [retail]"
+		}
+	},
+	{
+		version = "v2.56",
+		date = "2026-12-13",
+		entries = {
 			"Added: More questions and answers in the in-game help window",
 			"Updated: deDE, enUS, ruRU localizations"
 		}
@@ -75,13 +82,6 @@ MEM.CHANGELOG = {
 		entries = {
 			"Added: A help command lists available slash commands, and unknown commands show a hint in chat",
 			"Requires Arcane Wizard: Library revision 6 or later"
-		}
-	},
-	{
-		version = "v2.49",
-		date = "2026-11-14",
-		entries = {
-			"Minor code adjustments"
 		}
 	}
 	-- END GENERATED CHANGELOG
