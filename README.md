@@ -93,6 +93,9 @@ To manage the addon, type the following commands in chat and press Enter:
 * Type `/mem` or `/memento` to access the addon options menu.
 * Type `/mem help` or `/memento help` to see the available chat commands and answers to frequently asked questions.
 * Type `/mem changelog` or `/memento changelog` to open the changelog.
+* Type `/mem log` or `/memento log` to open the debug history.
+* Type `/mem version` or `/memento version` to see the addon, library, and game versions in chat.
+* Type `/mem profile` or `/memento profile` to see whether the current character uses the account profile or a character profile.
 
 ## Bugs & Feedback
 

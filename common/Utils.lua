@@ -117,7 +117,11 @@ function Utils:PrintDebugAdvanced(msg, ...)
 end
 
 function Utils.OpenHelp()
-	AWL.Frames:OpenSlashHelp(addonName, {SLASH_Memento1, SLASH_Memento2}, nil, {
+	AWL.Frames:OpenSlashHelp(addonName, {SLASH_Memento1, SLASH_Memento2}, {
+		{name = "log"},
+		{name = "version"},
+		{name = "profile"}
+	}, {
 		{id = "MEM-001", question = L["help.faq.screenshot-folder.question"], answer = L["help.faq.screenshot-folder.answer"]},
 		{id = "MEM-002", question = L["help.faq.interface.question"], answer = L["help.faq.interface.answer"]},
 		{id = "MEM-003", question = L["help.faq.new-area.question"], answer = L["help.faq.new-area.answer"]},
