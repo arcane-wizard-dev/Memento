@@ -18,27 +18,6 @@ local Capture = MEM.Modules.Capture
 local Utils = MEM.Modules.Utils
 
 -- Variables
-local minimapButtonProxy = setmetatable({}, {
-	__index = function(_, key)
-		if key == "hide" then
-			return not MEM.Settings.general["minimap-button"]["hide"]
-		end
-	end,
-	__newindex = function(_, key, value)
-		if key ~= "hide" then
-			return
-		end
-
-		MEM.Settings.general["minimap-button"]["hide"] = not value
-
-		if value then
-			Utils.minimapButton:Show(addonName)
-		else
-			Utils.minimapButton:Hide(addonName)
-		end
-	end,
-})
-
 local screenshotSoundOptions = {}
 
 for _, soundData in ipairs(MEM.SCREENSHOT_SOUNDS) do
@@ -254,7 +233,7 @@ function Options:Initialize()
 
 	-- Minimap Button Visibility
 	AWL.Settings:AddCheckbox(category, {
-		variableTable	= minimapButtonProxy,
+		variableTable	= Addon:CreateMinimapButtonProxy(MEM.Settings.general["minimap-button"], Utils.minimapButton),
 		settingKey		= addonName .. "_hide",
 		variableName	= "hide",
 		name			= L["options.general.minimap-button.name"],
