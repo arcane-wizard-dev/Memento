@@ -12,6 +12,14 @@ MEM.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: Chat commands to open the debug history (log), show version information (version), and check the active profile (profile)",
+			"Requires Arcane Wizard: Library revision 11 or later"
+		}
+	},
+	{
+		version = "v2.58",
+		date = "2026-12-23",
+		entries = {
 			"Added: TOC version for patch 1.60.2 [forever]"
 		}
 	},
@@ -72,13 +80,6 @@ MEM.CHANGELOG = {
 	{
 		version = "v2.51",
 		date = "2026-11-23",
-		entries = {
-			"Added: Option to temporarily disable HDR for manual and automatic screenshots"
-		}
-	},
-	{
-		version = "v2.51-alpha.1",
-		date = "2026-11-20",
 		entries = {
 			"Added: Option to temporarily disable HDR for manual and automatic screenshots"
 		}
